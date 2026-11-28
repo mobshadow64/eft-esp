@@ -445,7 +445,7 @@ public sealed class LauncherForm : Form
             }
             catch (Exception ex)
             {
-                var error = ex.GetBaseException().Message;
+                var error = ex.Message;
                 LogErr($"Load failed during {stage}: {error}", ex);
                 DisposeRuntime();
                 Invoke(() =>

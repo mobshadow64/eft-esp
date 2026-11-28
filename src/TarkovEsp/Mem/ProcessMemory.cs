@@ -50,6 +50,15 @@ public sealed unsafe class ProcessMemory : IMemory
         }
         catch (Exception ex)
         {
+            if (ex is Win32Exception { NativeErrorCode: 5 })
+            {
+                throw new InvalidOperationException(
+                    $"Windows denied module enumeration for '{processName}' (PID {Pid}). " +
+                    "The game may be protected by anti-cheat or running under a different security context; " +
+                    "this reader cannot attach to a protected process.",
+                    ex);
+            }
+
             throw new InvalidOperationException(
                 $"Attach stage 'module enumeration' failed for process '{processName}' (PID {Pid}) while looking for '{moduleName}'.",
                 ex);
