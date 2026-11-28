@@ -1,0 +1,13 @@
+{
+  "process": "EscapeFromTarkov",
+  "module": "GameAssembly.dll",
+  "features": {
+    "box": true,
+    "name": true,
+    "distance": true,
+    "skeleton": false,
+    "self": false
+  },
+  "colors": { "box": "#00FF88", "text": "#FFFFFF" },
+  "maxDistance": 500
+}

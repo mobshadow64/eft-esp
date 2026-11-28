@@ -1,0 +1,25 @@
+﻿# Visual Studio
+.vs/
+*.suo
+*.user
+
+# Build output and intermediate files
+.build/
+**/bin/
+**/obj/
+
+# Runtime output
+/logs/
+/Backup/
+/UpgradeLog.htm
+/TarkovEsp.exe
+/TarkovEsp.dll
+/TarkovEsp.pdb
+/TarkovEsp.deps.json
+/TarkovEsp.runtimeconfig.json
+/SharpGen.Runtime*.dll
+/Vortice.*.dll
+/data/buildhash.txt
+
+# Logs can be emitted under the app source during local runs
+**/logs/

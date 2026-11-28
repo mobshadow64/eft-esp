@@ -1,0 +1,36 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.12.12412.261 stable
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{CC312DE8-29E4-49C3-8970-7C12E98D2FA0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TarkovEsp", "src\TarkovEsp\TarkovEsp.csproj", "{D1B2277D-1668-46A8-92F2-F5EED46D077D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Debug|x64 = Debug|x64
+		Release|Any CPU = Release|Any CPU
+		Release|x64 = Release|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D1B2277D-1668-46A8-92F2-F5EED46D077D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D1B2277D-1668-46A8-92F2-F5EED46D077D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D1B2277D-1668-46A8-92F2-F5EED46D077D}.Debug|x64.ActiveCfg = Debug|x64
+		{D1B2277D-1668-46A8-92F2-F5EED46D077D}.Debug|x64.Build.0 = Debug|x64
+		{D1B2277D-1668-46A8-92F2-F5EED46D077D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D1B2277D-1668-46A8-92F2-F5EED46D077D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D1B2277D-1668-46A8-92F2-F5EED46D077D}.Release|x64.ActiveCfg = Release|x64
+		{D1B2277D-1668-46A8-92F2-F5EED46D077D}.Release|x64.Build.0 = Release|x64
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{D1B2277D-1668-46A8-92F2-F5EED46D077D} = {CC312DE8-29E4-49C3-8970-7C12E98D2FA0}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A2E1FC69-B510-48CD-8752-258204669BEE}
+	EndGlobalSection
+EndGlobal

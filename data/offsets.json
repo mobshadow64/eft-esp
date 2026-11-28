@@ -1,0 +1,153 @@
+{
+  "build": "1",
+  "dumpDate": "2026-08-24T16:15:00Z",
+  "dumpHash": "eft_2026-08-24_16-15",
+  "_verified": false,
+  "offsets": {
+    "unity": {
+      "list_items": "10",
+      "list_size": "18",
+      "array_first": "20",
+      "string_len": "10",
+      "string_chars": "14",
+      "component_native": "10",
+      "klass_name": "10",
+      "klass_ns": "18",
+      "klass_static_fields": "b8",
+      "native_xform_pos": "90",
+      "_verified": true
+    },
+    "native_camera": {
+      "view": "334",
+      "proj": "374",
+      "view_old": "a8",
+      "proj_old": "e8",
+      "_verified": true
+    },
+    "game_object": {
+      "next_object": "8",
+      "components": "30",
+      "_verified": false
+    },
+    "native_transform": {
+      "local_position": "90",
+      "local_rotation": "a0",
+      "local_scale": "b0",
+      "father": "48",
+      "matrix": "80",
+      "_verified": false
+    },
+    "game_world": {
+      "MainPlayer": "230",
+      "AllAlivePlayersList": "1c8",
+      "RegisteredPlayers": "1d0",
+      "AllAlivePlayerBridges": "1a8",
+      "LocationId": "e8",
+      "_verified": true
+    },
+    "player": {
+      "characterController": "40",
+      "MovementContext": "60",
+      "playerBody": "1a0",
+      "IsYourPlayer": "b89",
+      "PlayerBones": "b40",
+      "Profile": "9c0",
+      "healthController": "a20",
+      "IsInBufferZone": "6c1",
+      "IsVisibleToCamera": "9f4",
+      "_verified": true
+    },
+    "simple_character_controller": {
+      "currentPosition": "c0",
+      "velocity": "f0",
+      "isGrounded": "d8",
+      "_verified": true
+    },
+    "movement_context": {
+      "playerTransform": "10",
+      "poseLevel": "94",
+      "MaxSpeed": "37c",
+      "PreviousPosition": "370",
+      "isGrounded": "3e9",
+      "_verified": true
+    },
+    "player_body": {
+      "meshTransform": "20",
+      "PlayerBones": "28",
+      "isYourPlayer": "d8",
+      "_verified": true
+    },
+    "player_bones": {
+      "Player": "20",
+      "Weapon_Root_Third": "40",
+      "Neck": "50",
+      "R_Neck": "60",
+      "R_Head": "6c",
+      "Shoulders": "90",
+      "LeftPalm": "b0",
+      "RightPalm": "b8",
+      "Ribcage": "148",
+      "Head": "150",
+      "LeftShoulder": "158",
+      "RightShoulder": "160",
+      "LeftThigh2": "168",
+      "RightThigh2": "170",
+      "BodyTransform": "178",
+      "Pelvis": "188",
+      "LeftThigh1": "190",
+      "RightThigh1": "198",
+      "Spine1": "250",
+      "Spine3": "1a0",
+      "Fireport": "1d0",
+      "HeadCameraCollider": "220",
+      "_verified": true
+    },
+    "profile": {
+      "Id": "10",
+      "AccountId": "18",
+      "Info": "48",
+      "Nickname": "48:10",
+      "_verified": true,
+      "_note": "Profile.Info (0x48) -> ProfileInfo.Nickname (0x10) = Il2CppString*"
+    },
+    "profile_info": {
+      "Nickname": "10",
+      "Side": "48",
+      "_verified": true
+    },
+    "observed_player_view": {
+      "Id": "90",
+      "ProfileId": "c8",
+      "NickName": "d8",
+      "IsAI": "c0",
+      "PlayerBones": "f0",
+      "PlayerBody": "f8",
+      "CharacterController": "100",
+      "Side": "b4",
+      "IsVisibleToCamera": "6c",
+      "_verified": true
+    },
+    "camera_manager": {
+      "Camera": "70",
+      "_verified": true
+    },
+    "camera_component": {
+      "native": "10",
+      "_verified": true
+    },
+    "active_health_controller": {
+      "Player": "d8",
+      "HealthChangedEvent": "120",
+      "_verified": true
+    },
+    "health_value": {
+      "Value": "10",
+      "LastDiff": "24",
+      "_verified": true
+    }
+  },
+  "statics": {
+    "GameObjectManager": null,
+    "_note": "null = resolve at runtime via brute-force scan, see GomResolver.cs"
+  }
+}
